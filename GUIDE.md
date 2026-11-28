@@ -135,7 +135,7 @@ Leads don't fall out of your tools. They fall out of the handoffs between them.
 
 **Do it yourself.** Start with The 1-Person Sales Team. It's free, and it writes the page, the order bump and the upsell for one offer. https://ekaistone.com/training
 
-**With me.** The Strategy Call + Action Plan is $2,500 for 90 minutes with me, plus a detailed step by step action plan you can follow to close your gaps. https://ekaistone.com/strategy-session/playbook
+**With me.** The Strategy Session + Playbook is $2,500 for 90 minutes with me, plus a detailed step by step action plan you can follow to close your gaps. https://ekaistone.com/strategy-session/playbook
 
 **Done for you.** The Low-Ticket Product Build, from $4,999, is your offer, page, checkout and portal built for you. It starts with the $150 Discovery Call. https://ekaistone.com/websites
 
